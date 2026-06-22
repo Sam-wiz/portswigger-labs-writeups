@@ -50,15 +50,15 @@ Location: /admin
 
 **Screenshot 1 – Burp Intruder results showing the single `HTTP 200` response identifying the live internal IP:**
 
-![Intruder scan results with live IP](images/Basic SSRF against another back-end system.png)
+![Intruder scan results with live IP](<images/Basic SSRF against another back-end system.png>)
 
 **Screenshot 2 – Final SSRF POST request targeting the discovered IP to delete Carlos:**
 
-![Final SSRF delete request](images/Basic SSRF against another back-end system-1.png)
+![Final SSRF delete request](<images/Basic SSRF against another back-end system-1.png>)
 
 **Screenshot 3 – Confirmation response after deletion:**
 
-![Deletion confirmation](images/Basic SSRF against another back-end system-2.png)
+![Deletion confirmation](<images/Basic SSRF against another back-end system-2.png>)
 
 # **Impact**
 

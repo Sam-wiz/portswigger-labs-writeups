@@ -72,7 +72,7 @@ Each iteration sends one HTTP request. For a 20-character password over a 36-cha
 
 **Screenshot – Terminal output showing the Python script extracting the password character by character:**
 
-![Python script output with extracted password](images/Blind SQL injection with conditional responses.png)
+![Python script output with extracted password](<images/Blind SQL injection with conditional responses.png>)
 
 # **Impact**
 

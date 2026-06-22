@@ -50,11 +50,11 @@ x||ping -c 10 127.0.0.1||
 
 **Screenshot 1 – POST request showing the URL-encoded `ping` payload in the email field:**
 
-![Request with ping payload](images/Blind OS command injection with time delays.png)
+![Request with ping payload](<images/Blind OS command injection with time delays.png>)
 
 **Screenshot 2 – Burp Repeater response time exceeding 10,000 ms confirming execution:**
 
-![Repeater showing 10s+ response time](images/Blind OS command injection with time delays-1.png)
+![Repeater showing 10s+ response time](<images/Blind OS command injection with time delays-1.png>)
 
 # **Impact**
 

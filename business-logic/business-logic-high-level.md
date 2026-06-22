@@ -55,7 +55,7 @@ Checkout completes. The Leather Jacket is included in the order despite the mani
 
 **Screenshot – Cart page displaying a negative subtotal after the injected negative quantity:**
 
-![Cart showing negative total](images/High-level logic vulnerability.png)
+![Cart showing negative total](<images/High-level logic vulnerability.png>)
 
 # **Impact**
 

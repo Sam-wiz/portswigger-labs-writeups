@@ -62,11 +62,11 @@ Cookie: session=abc123...; Admin=true
 
 **Screenshot 1 – Burp Repeater showing the modified `Admin=true` cookie in the request:**
 
-![Request with Admin=true cookie](images/User role controlled by request parameter.png)
+![Request with Admin=true cookie](<images/User role controlled by request parameter.png>)
 
 **Screenshot 2 – HTTP 200 response rendering the Administrator panel:**
 
-![Admin panel response](images/User role controlled by request parameter-1.png)
+![Admin panel response](<images/User role controlled by request parameter-1.png>)
 
 # **Impact**
 

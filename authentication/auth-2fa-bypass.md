@@ -42,7 +42,7 @@ The session cookie from step 1 is accepted as fully authenticated in step 2 beca
 
 **Screenshot – `/my-account` page rendered as Carlos after skipping the OTP step:**
 
-![Carlos account page rendered](images/2FA simple bypass.png)
+![Carlos account page rendered](<images/2FA simple bypass.png>)
 
 # **Impact**
 

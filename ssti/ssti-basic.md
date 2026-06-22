@@ -58,7 +58,7 @@ ERB.new("#{params[:message]}").result
 
 **Screenshot – Lab solved banner confirming the ERB `system()` payload executed and deleted the target file:**
 
-![Lab solved after ERB system() execution](images/Basic server-side template injection.png)
+![Lab solved after ERB system() execution](<images/Basic server-side template injection.png>)
 
 # **Impact**
 

@@ -55,7 +55,7 @@ The URL fragment `#x` maps to the injected tag's `id=x`, triggering the browser 
 
 **Screenshot – `alert(document.cookie)` executing in the victim's browser:**
 
-![Reflected XSS alert with cookie value](images/Reflected XSS into HTML context with all tags blocked except custom ones.png)
+![Reflected XSS alert with cookie value](<images/Reflected XSS into HTML context with all tags blocked except custom ones.png>)
 
 # **Impact**
 

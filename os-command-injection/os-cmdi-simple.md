@@ -44,7 +44,7 @@ stockcheck.pl 1 1|whoami
 
 **Screenshot – HTTP 200 response displaying the OS username from the injected `whoami` command:**
 
-![Response showing command output](images/OS command injection, simple case.png)
+![Response showing command output](<images/OS command injection, simple case.png>)
 
 # **Impact**
 

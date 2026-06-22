@@ -47,7 +47,7 @@ The JavaScript fires `submit()` immediately on page load — no user interaction
 
 **Screenshot – Intercepted POST request showing the absence of any CSRF token:**
 
-![Change-email request with no CSRF token](images/CSRF vulnerability with no defenses.png)
+![Change-email request with no CSRF token](<images/CSRF vulnerability with no defenses.png>)
 
 # **Impact**
 

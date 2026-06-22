@@ -43,7 +43,7 @@ Total:                $0.01
 
 **Screenshot – Order confirmation page showing the Leather Jacket purchased at the manipulated price:**
 
-![Order confirmed at manipulated price](images/Excessive trust in client-side controls.png)
+![Order confirmed at manipulated price](<images/Excessive trust in client-side controls.png>)
 
 # **Impact**
 

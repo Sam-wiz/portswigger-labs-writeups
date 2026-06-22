@@ -45,7 +45,7 @@ The `204 No Content` confirms the resource was deleted successfully.
 
 **Screenshot – Burp Repeater showing the `DELETE /api/user/carlos` request returning 204 No Content:**
 
-![DELETE request returning 204](images/Exploiting an API endpoint using documentation.png)
+![DELETE request returning 204](<images/Exploiting an API endpoint using documentation.png>)
 
 # **Impact**
 

@@ -58,7 +58,7 @@ blog-post-author-display=user.name}}{% import os %}{{os.system('rm /home/carlos/
 
 **Screenshot – Lab solved banner after the Tornado template evaluated the injected OS command:**
 
-![Lab solved after template injection](images/Basic server-side template injection (code context).png)
+![Lab solved after template injection](<images/Basic server-side template injection (code context).png>)
 
 # **Impact**
 

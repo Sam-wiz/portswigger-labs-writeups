@@ -64,11 +64,11 @@ The plaintext password is printed verbatim by the database engine inside the err
 
 **Screenshot 1 – HTTP request showing URL-encoded payload in the Cookie header:**
 
-![Request with payload in Cookie](images/Visible error-based SQL injection.png)
+![Request with payload in Cookie](<images/Visible error-based SQL injection.png>)
 
 **Screenshot 2 – HTTP 500 response body highlighting the extracted password in the error message:**
 
-![500 response with leaked password](images/Visible error-based SQL injection-1.png)
+![500 response with leaked password](<images/Visible error-based SQL injection-1.png>)
 
 # **Impact**
 

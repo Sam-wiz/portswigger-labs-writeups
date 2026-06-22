@@ -49,11 +49,11 @@ The `302` redirect confirms the deletion was processed by the internal admin han
 
 **Screenshot 1 – Burp Repeater showing the `stockApi` parameter set to the localhost admin delete URL:**
 
-![SSRF request to localhost/admin/delete](images/Basic SSRF against the local server.png)
+![SSRF request to localhost/admin/delete](<images/Basic SSRF against the local server.png>)
 
 **Screenshot 2 – HTTP 302 response confirming internal admin action executed:**
 
-![302 response confirming deletion](images/Basic SSRF against the local server-1.png)
+![302 response confirming deletion](<images/Basic SSRF against the local server-1.png>)
 
 # **Impact**
 

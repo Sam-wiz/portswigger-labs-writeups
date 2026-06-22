@@ -53,11 +53,11 @@ Location: /my-account
 
 **Screenshot 1 – Intruder results table showing the length anomaly that identifies the valid username:**
 
-![Intruder results with length anomaly](images/Username enumeration via different responses.png)
+![Intruder results with length anomaly](<images/Username enumeration via different responses.png>)
 
 **Screenshot 2 – HTTP response body showing "Incorrect password" confirming the valid username:**
 
-![Response showing Incorrect password message](images/Username enumeration via different responses-1.png)
+![Response showing Incorrect password message](<images/Username enumeration via different responses-1.png>)
 
 # **Impact**
 

@@ -65,7 +65,7 @@ Add the item to cart → proceed to checkout → order confirmed for $0.00.
 
 **Screenshot – `PATCH` request setting the Leather Jacket price to $0 in Burp Repeater:**
 
-![PATCH request with price 0](images/Finding and exploiting an unused API endpoint.png)
+![PATCH request with price 0](<images/Finding and exploiting an unused API endpoint.png>)
 
 # **Impact**
 

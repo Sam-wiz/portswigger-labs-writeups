@@ -42,7 +42,7 @@ GET /administrator-panel/delete?username=carlos HTTP/2
 
 **Screenshot – `/robots.txt` in browser exposing the admin panel path:**
 
-![robots.txt showing admin path](images/Unprotected admin functionality.png)
+![robots.txt showing admin path](<images/Unprotected admin functionality.png>)
 
 # **Impact**
 

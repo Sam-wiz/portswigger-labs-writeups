@@ -64,11 +64,11 @@ peter:x:1000:1000::/home/peter:/bin/bash
 
 **Screenshot 1 – XML request body in Burp Repeater with injected DOCTYPE and entity reference:**
 
-![XXE request with DOCTYPE injection](images/Exploiting XXE using external entities to retrieve files.png)
+![XXE request with DOCTYPE injection](<images/Exploiting XXE using external entities to retrieve files.png>)
 
 **Screenshot 2 – HTTP response leaking the contents of `/etc/passwd`:**
 
-![Response showing /etc/passwd contents](images/Exploiting XXE using external entities to retrieve files-1.png)
+![Response showing /etc/passwd contents](<images/Exploiting XXE using external entities to retrieve files-1.png>)
 
 # **Impact**
 

@@ -61,11 +61,11 @@ Attacker XML  →  DOCTYPE: &xxe; = http://169.254.169.254/latest/meta-data/...
 
 **Screenshot 1 – XML request in Burp Repeater with the SSRF URL in the DOCTYPE SYSTEM identifier:**
 
-![XXE SSRF request](images/Exploiting XXE to perform SSRF attacks.png)
+![XXE SSRF request](<images/Exploiting XXE to perform SSRF attacks.png>)
 
 **Screenshot 2 – HTTP response exposing the IAM `SecretAccessKey` from the metadata service:**
 
-![IAM credentials in response](images/Exploiting XXE to perform SSRF attacks-1.png)
+![IAM credentials in response](<images/Exploiting XXE to perform SSRF attacks-1.png>)
 
 # **Impact**
 
